@@ -1,36 +1,121 @@
-2026-07-14T10:27:11,798 [Test worker] INFO  (BaseTest.java:26) - Iniciando la configuración
-2026-07-14T10:27:12,335 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:12,338 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:12,443 [Test worker] INFO  (BaseTest.java:28) - Configuración exitosa
-2026-07-14T10:27:12,467 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:12,470 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:16,016 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:16,018 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:17,122 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:17,125 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:17,129 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:18,545 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:20,071 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:22,248 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:23,411 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:23,467 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:23,469 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T10:27:24,198 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:40,057 [Test worker] INFO  (BaseTest.java:27) - Iniciando la configuración
-2026-07-14T12:02:40,480 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:40,481 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:40,567 [Test worker] INFO  (BaseTest.java:29) - Configuración exitosa
-2026-07-14T12:02:40,601 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:40,604 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:42,645 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:42,647 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:43,260 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:43,261 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:43,264 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:44,162 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:44,694 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:45,770 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:46,257 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:46,301 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:46,303 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
-2026-07-14T12:02:46,775 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T13:29:30,325 [Test worker] INFO  (BaseTest.java:27) - Iniciando la configuración
+2026-07-16T13:29:30,757 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T13:29:30,759 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T13:29:30,827 [Test worker] INFO  (BaseTest.java:29) - Configuración exitosa
+2026-07-16T13:29:30,855 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T13:29:30,856 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T13:29:33,156 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T15:06:56,585 [Test worker] INFO  (BaseTest.java:26) - Iniciando la configuración
+2026-07-16T15:06:57,011 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T15:06:57,013 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T15:06:57,105 [Test worker] INFO  (BaseTest.java:28) - Configuración exitosa
+2026-07-16T15:06:57,141 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T15:06:57,143 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T15:06:57,168 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T15:06:59,435 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T15:30:11,891 [Test worker] INFO  (BaseTest.java:26) - Iniciando la configuración
+2026-07-16T15:30:12,272 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T15:30:12,274 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T15:30:12,355 [Test worker] INFO  (BaseTest.java:28) - Configuración exitosa
+2026-07-16T15:30:12,395 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T15:30:12,396 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T15:30:12,429 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T15:30:14,381 [Test worker] INFO  (ApplicationProperties.java:20) - Property file to read application-dev.properties
+2026-07-16T17:49:56,185 [Test worker] INFO  (BaseTest.java:30) - Iniciando la configuración
+2026-07-16T17:49:56,624 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:49:56,625 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:49:56,709 [Test worker] INFO  (BaseTest.java:32) - Configuración exitosa
+2026-07-16T17:49:56,747 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:49:56,748 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:49:58,757 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:49:58,758 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:49:58,784 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:49:59,479 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:49:59,491 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:49:59,492 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:00,043 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:00,045 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:00,048 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:00,994 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:01,483 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:02,482 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:02,946 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:03,004 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:03,005 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:03,464 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:50:04,006 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:50:04,009 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:50:04,408 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:50:04,410 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:50:04,817 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:50:04,819 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:50:05,201 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:50:05,204 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:50:05,591 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:50:05,594 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:50:06,083 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:50:06,089 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:50:06,555 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:50:06,558 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:50:07,041 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:50:07,045 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:50:07,502 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:50:07,505 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:54:14,647 [Test worker] INFO  (BaseTest.java:30) - Iniciando la configuración
+2026-07-16T17:54:15,090 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:15,092 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:15,169 [Test worker] INFO  (BaseTest.java:32) - Configuración exitosa
+2026-07-16T17:54:15,196 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:15,197 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:17,096 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:17,097 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:17,120 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:17,805 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:17,817 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:17,818 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:18,375 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:18,377 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:18,379 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:19,200 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:19,699 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:20,884 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:21,901 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:21,948 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:21,949 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:22,528 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T17:54:23,023 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:54:23,025 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:54:23,375 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:54:23,377 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:54:23,874 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:54:23,876 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:54:24,264 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:54:24,266 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:54:24,642 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:54:24,644 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:54:25,069 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:54:25,071 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:54:25,526 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:54:25,528 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:54:25,964 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:54:25,966 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T17:54:26,462 [Test worker] INFO  (ReqResTest.java:34) - Iniciando la configuración
+2026-07-16T17:54:26,462 [Test worker] INFO  (ReqResTest.java:47) - Configuración exitosa
+2026-07-16T18:05:28,970 [Test worker] INFO  (BaseTest.java:30) - Iniciando la configuración
+2026-07-16T18:05:29,431 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:05:29,433 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:05:29,514 [Test worker] INFO  (BaseTest.java:32) - Configuración exitosa
+2026-07-16T18:05:29,636 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:05:31,309 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:08:18,370 [Test worker] INFO  (BaseTest.java:30) - Iniciando la configuración
+2026-07-16T18:08:18,779 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:08:18,782 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:08:18,856 [Test worker] INFO  (BaseTest.java:32) - Configuración exitosa
+2026-07-16T18:08:18,985 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:08:20,769 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:15:08,429 [Test worker] INFO  (BaseTest.java:30) - Iniciando la configuración
+2026-07-16T18:15:08,841 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:15:08,842 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:15:08,913 [Test worker] INFO  (BaseTest.java:32) - Configuración exitosa
+2026-07-16T18:15:09,048 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
+2026-07-16T18:15:10,631 [Test worker] INFO  (ApplicationProperties.java:22) - Property file to read application-dev.properties
