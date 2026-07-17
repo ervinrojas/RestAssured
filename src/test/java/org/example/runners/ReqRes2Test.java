@@ -7,6 +7,7 @@ import io.restassured.response.Response;
 import org.example.model.LoginRequest;
 import org.apache.http.HttpStatus;
 import org.hamcrest.MatcherAssert;
+import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 import java.util.HashMap;
@@ -35,7 +36,7 @@ public class ReqRes2Test extends BaseTest {
     public void loginTest(){
         Map<String, Object> body = new HashMap<>();
         body.put("email", ConfVariables.getEmail());
-        body.put("project_id", Integer.valueOf(ConfVariables.getProjectId()));
+        body.put("password", ConfVariables.getPassword());
         given()
                 .body(body)
                 .post(LOGIN_ENDPOINT)
@@ -147,13 +148,9 @@ public class ReqRes2Test extends BaseTest {
     }
 
     @Test
+    @DisplayName("Success Login with valid credentials")
     public void loginRequest(){
-        /*LoginRequest user = new LoginRequest();
-        user.setEmail(ConfVariables.getEmail());
-        user.setPassword(ConfVariables.getPassword());*/
-
         LoginRequest user = aLogin()
-                .aLogin()
                 .email(ConfVariables.getEmail())
                 .password(ConfVariables.getPassword())
                 .build();
@@ -174,27 +171,41 @@ public class ReqRes2Test extends BaseTest {
     }
 
     @Test
-    public void loginRequest2(){
-        LoginRequest user = aLogin()
-                .aLogin()
-                .email(ConfVariables.getEmail())
-                .password(ConfVariables.getPassword())
-                .build();
-        LoginRequest userMissingInformation = CreateDataFactory.missingAllInformation();
-        LoginRequest userWithInvalidEmail = CreateDataFactory.userWithInvalidEmail();
-
-        LoginResponse userResponse =
+    @DisplayName("Failure Login without email and password")
+    public void loginWithMissingInformation(){
+        LoginRequest userMissingInfo = CreateDataFactory.missingAllInformation();
                 given()
                         .when()
-                        .contentType(ContentType.JSON)
-                        .body(user)
+                        .body(userMissingInfo)
                         .post(LOGIN_ENDPOINT)
                         .then()
-                        .statusCode(200)
-                        .contentType(equalTo("application/json; charset=utf-8"))
-                        .extract().body()
-                        .as(LoginResponse.class);
+                        .statusCode(400)
+                        .contentType(equalTo("application/json; charset=utf-8"));
+    }
 
-        MatcherAssert.assertThat(userResponse.getToken(), equalTo(ConfVariables.getExpectedToken()));
+    @Test
+    @DisplayName("Failure Login user with invalid email")
+    public void loginWithInvalidEmail(){
+        LoginRequest userWithInvalidEmail = CreateDataFactory.userWithInvalidEmail();
+                given()
+                        .when()
+                        .body(userWithInvalidEmail)
+                        .post(LOGIN_ENDPOINT)
+                        .then()
+                        .statusCode(400)
+                        .contentType(equalTo("application/json; charset=utf-8"));
+    }
+
+    @Test
+    @DisplayName("Failure Login email and password null")
+    public void loginWithNullInformation(){
+        LoginRequest userNullInfo = CreateDataFactory.missingAllInformation();
+                given()
+                        .when()
+                        .body(userNullInfo)
+                        .post(LOGIN_ENDPOINT)
+                        .then()
+                        .statusCode(400)
+                        .contentType(equalTo("application/json; charset=utf-8"));
     }
 }
